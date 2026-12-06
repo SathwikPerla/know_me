@@ -3,7 +3,7 @@ import type { Profile } from './types';
 export const profile: Profile = {
   name: 'Sathwik Perla',
   shortName: 'Sathwik',
-  logoText: 'sathwik.',
+  logoText: 'Sathwik Perla',
   roles: ['Forward Deployed Engineer', 'AI/Backend Systems Engineer'],
   heroEyebrow: 'Aspiring FDE · AI/Backend Systems Engineer',
   heroText:
