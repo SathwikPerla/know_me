@@ -1,0 +1,27 @@
+# dependencies & build output
+node_modules/
+.next/
+out/
+.vercel
+.env*
+.DS_Store
+*.tsbuildinfo
+
+# planning & AI tooling (kept locally, not published)
+CLAUDE.md
+PLAN.md
+contextDetails.md
+handoff/
+assets-src/
+.claude/
+site/AGENTS.md
+site/CLAUDE.md
+
+# raw source image (the optimized copy lives in site/public/images)
+Profile Portrait with Golden Halo.png
+
+# audio files are never committed (music comes from Spotify embeds)
+*.mp3
+*.wav
+*.m4a
+*.flac
