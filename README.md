@@ -1,6 +1,6 @@
 # know_me
 
-My personal portfolio: projects, achievements and hobbies. Built by Perla Krishna Sathwik, aspiring Forward Deployed Engineer and AI/Backend Systems Engineer.
+My personal portfolio: projects, achievements and hobbies. Built by Sathwik Perla, aspiring Forward Deployed Engineer and AI/Backend Systems Engineer.
 
 ## Highlights
 

@@ -1,7 +1,7 @@
 import type { Profile } from './types';
 
 export const profile: Profile = {
-  name: 'Perla Krishna Sathwik',
+  name: 'Sathwik Perla',
   shortName: 'Sathwik',
   logoText: 'sathwik.',
   roles: ['Forward Deployed Engineer', 'AI/Backend Systems Engineer'],
@@ -18,7 +18,7 @@ export const profile: Profile = {
   siteUrl: 'https://example.vercel.app', // TODO: set after first Vercel deploy
   heroImage: {
     src: '/images/hero-portrait.webp',
-    alt: 'Side profile portrait of Perla Krishna Sathwik in front of a golden circle',
+    alt: 'Side profile portrait of Sathwik Perla in front of a golden circle',
     width: 1000,
     height: 1065,
   },
