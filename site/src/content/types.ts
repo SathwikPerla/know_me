@@ -28,6 +28,17 @@ export interface Profile {
   education: string;
   resumePath: string;
   siteUrl: string;
+  seo: {
+    title: string;
+    description: string;
+    keywords: string[];
+    jobTitle: string;
+    knowsAbout: string[];
+    /** Google Search Console HTML-tag verification code. Leave '' to omit the tag. */
+    googleVerification: string;
+    /** Optional X/Twitter handle without '@'. Leave '' to omit. */
+    twitterHandle: string;
+  };
   heroImage: { src: string; alt: string; width: number; height: number };
   socials: SocialLink[];
 }

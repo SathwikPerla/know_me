@@ -15,7 +15,34 @@ export const profile: Profile = {
   location: 'Bangalore, India',
   education: 'B.Sc (Hons) Computer Science · BITS Pilani × Scaler School of Technology · 2024–2028',
   resumePath: '/resume.pdf',
-  siteUrl: 'https://example.vercel.app', // TODO: set after first Vercel deploy
+  siteUrl: 'https://example.vercel.app', // TODO: set after first Vercel deploy (your real domain)
+  seo: {
+    title: 'Sathwik Perla | AI & Backend Systems Engineer',
+    description:
+      'Sathwik Perla: AI/backend engineer and CS student at Scaler School of Technology × BITS Pilani. Builds multi-agent systems with Python, FastAPI and Next.js.',
+    keywords: [
+      'Sathwik Perla',
+      'Sathwik',
+      'Sathwik portfolio',
+      'Sathwik developer',
+      'Sathwik Perla portfolio',
+      'Sathwik Perla software engineer',
+      'Forward Deployed Engineer',
+      'AI engineer',
+      'backend engineer',
+      'multi-agent systems',
+      'Scaler School of Technology',
+      'BITS Pilani',
+      'Python',
+      'FastAPI',
+      'Next.js',
+      'TypeScript',
+    ],
+    jobTitle: 'AI/Backend Systems Engineer',
+    knowsAbout: ['Multi-agent AI systems', 'Backend engineering', 'Python', 'FastAPI', 'TypeScript', 'Next.js', 'LLM applications'],
+    googleVerification: 'YOUR_VERIFICATION_CODE', // TODO: from Google Search Console (HTML tag method)
+    twitterHandle: '', // TODO: optional, e.g. 'yourhandle'
+  },
   heroImage: {
     src: '/images/hero-portrait.webp',
     alt: 'Side profile portrait of Sathwik Perla in front of a golden circle',
