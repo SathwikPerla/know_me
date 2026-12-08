@@ -22,10 +22,10 @@ export const hobbies: Hobby[] = [
   },
   {
     title: 'Building for family',
-    description: "Writing small tools that solve real problems in my dad's business: an interest calculator for ledger statements and the Junnu Mukka Sarees website.",
+    description: "Writing small tools that solve real problems in my dad's business (Junnu Mukka Sarees): an interest calculator for ledger statements and SaveCustomers, a bulk image rebranding tool.",
     links: [
       { label: 'Interest Ledger', href: 'https://github.com/SathwikPerla/Interest-Ledger' },
-      // TODO: add { label: 'Junnu Mukka Sarees', href: '<live url>' }
+      { label: 'SaveCustomers', href: 'https://github.com/SathwikPerla/SaveCustomers' },
     ],
   },
 ];
