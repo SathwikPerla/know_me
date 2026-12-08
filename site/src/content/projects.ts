@@ -291,7 +291,7 @@ export const projects: Project[] = [
     highlights: [],
     tech: ['JavaScript'],
     category: 'fun',
-    links: [{ label: 'GitHub', href: gh('Demon-Slayer-Fan-Website') }],
+    links: [{ label: 'Live site', href: 'https://demon-slayer-fan-website.vercel.app/' }],
     order: 1,
   },
   {

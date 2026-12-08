@@ -16,7 +16,7 @@ export const hobbies: Hobby[] = [
     title: 'Anime',
     description: 'Demon Slayer and Attack on Titan fan. I liked them enough to build websites about them.',
     links: [
-      { label: 'Demon Slayer site', href: 'https://github.com/SathwikPerla/Demon-Slayer-Fan-Website' },
+      { label: 'Demon Slayer site', href: 'https://demon-slayer-fan-website.vercel.app/' },
       { label: 'AOT portfolio', href: 'https://aot-themed-portfolio.vercel.app' },
     ],
   },
