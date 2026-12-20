@@ -25,3 +25,7 @@ Profile Portrait with Golden Halo.png
 *.wav
 *.m4a
 *.flac
+
+# design research lab (local only)
+portfolio-design-lab/
+DESIGN_MISSION.md

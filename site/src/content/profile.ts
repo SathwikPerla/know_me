@@ -15,7 +15,7 @@ export const profile: Profile = {
   location: 'Bangalore, India',
   education: 'B.Sc (Hons) Computer Science · BITS Pilani × Scaler School of Technology · 2024–2028',
   resumePath: '/resume.pdf',
-  siteUrl: 'https://example.vercel.app', // TODO: set after first Vercel deploy (your real domain)
+  siteUrl: 'https://sathwikperla.vercel.app',
   seo: {
     title: 'Sathwik Perla | AI & Backend Systems Engineer',
     description:
@@ -40,7 +40,7 @@ export const profile: Profile = {
     ],
     jobTitle: 'AI/Backend Systems Engineer',
     knowsAbout: ['Multi-agent AI systems', 'Backend engineering', 'Python', 'FastAPI', 'TypeScript', 'Next.js', 'LLM applications'],
-    googleVerification: 'YOUR_VERIFICATION_CODE', // TODO: from Google Search Console (HTML tag method)
+    googleVerification: '', // optional: Google Search Console HTML-tag code
     twitterHandle: '', // TODO: optional, e.g. 'yourhandle'
   },
   heroImage: {
